@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="142" viewBox="0 0 820 142">
-  <rect x="1" y="1" width="818" height="140" rx="14" fill="#111820" stroke="#365d4e" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="142" viewBox="0 0 1120 142">
+  <rect x="1" y="1" width="1118" height="140" rx="14" fill="#111820" stroke="#365d4e" stroke-width="2"/>
   <rect x="1" y="1" width="12" height="140" rx="6" fill="#174D38"/>
   <g transform="translate(36 34)" stroke="#6ca889" stroke-width="3" fill="none"><rect x="0" y="0" width="66" height="66" rx="8"/><path d="M14 18h38M14 32h38M14 46h25"/></g>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="132" y="55" fill="#F2F2F2" font-size="27" font-weight="700">API de Vendas</text>
     <text x="132" y="81" fill="#CBCBCB" font-size="16">API REST para clientes, produtos, pedidos e vendas, com MySQL.</text>
     <text x="132" y="111" fill="#83b99c" font-size="13" font-weight="700" letter-spacing="1">NODE.JS · MYSQL · REST API · STATUS: FINALIZANDO</text>
-    <text x="785" y="34" fill="#83b99c" font-size="20" text-anchor="end">↗</text>
+    <g transform="translate(1070 17)" fill="none" stroke="#83b99c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 15V0h15M1 14L15 0"/></g>
   </g>
 </svg>
