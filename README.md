@@ -4,6 +4,9 @@
     width="100%"
     alt="OBCECADO — Transformando ideias em realidade"
   />
+  <p>
+  <sub>BACK-END · TECHNOLOGY · CONTINUOUS LEARNING</sub>
+</p>
 </div>
 
 
@@ -26,10 +29,6 @@
 <p>
   Acredito que cada projeto é uma extensão do meu conhecimento
   e uma oportunidade de aprender, experimentar, errar e evoluir.
-</p>
-
-<p>
-  <sub>BACK-END · TECHNOLOGY · CONTINUOUS LEARNING</sub>
 </p>
 
 <br/>
