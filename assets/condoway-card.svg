@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2eee7"/><stop offset="1" stop-color="#d9d1c6"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="174" rx="15" fill="url(#bg)" stroke="#5b2929" stroke-width="2"/>
+<path d="M1 16 Q1 1 16 1 H118 L1 118Z" fill="#4d1717"/>
+<path d="M0 120 L120 0 H156 L0 156Z" fill="#6c2525" opacity=".85"/>
+<g fill="#172326" opacity=".96">
+<path d="M28 166V92l39-32v106z"/><path d="M75 166V52l42-31v145z"/><path d="M124 166V78l35-25v113z"/>
+</g>
+<g stroke="#d9d1c6" stroke-width="2" opacity=".5"><path d="M38 105h20M38 122h20M85 68h22M85 86h22M85 104h22M134 91h18M134 108h18"/></g>
+<text x="190" y="57" fill="#4d1717" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">CondoWay</text>
+<text x="190" y="88" fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="16">Gestão condominial e comunicação</text>
+<text x="190" y="111" fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="16">entre moradores e portaria.</text>
+<line x1="190" y1="128" x2="520" y2="128" stroke="#8b8178"/>
+<text x="190" y="151" fill="#4d1717" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1">NEXT.JS  ·  REACT NATIVE  ·  TYPESCRIPT  ·  PRISMA</text>
+<text x="528" y="28" fill="#4d1717" font-family="Arial" font-size="22" text-anchor="end">↗</text>
+</svg>
