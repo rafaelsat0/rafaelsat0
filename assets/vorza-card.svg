@@ -1,19 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2eee7"/><stop offset="1" stop-color="#d9d1c6"/></linearGradient></defs>
-<rect x="1" y="1" width="558" height="174" rx="15" fill="url(#bg)" stroke="#174d38" stroke-width="2"/>
-<path d="M1 16 Q1 1 16 1 H118 L1 118Z" fill="#174d38"/>
-<path d="M0 120 L120 0 H156 L0 156Z" fill="#4d1717" opacity=".9"/>
-<g transform="translate(18 78)" fill="#17191b">
-<path d="M8 38l17-18 45-10 31-22 44 5 23 20 29 8 13 17-10 9h-17a15 15 0 0 0-29 0H69a15 15 0 0 0-29 0H20z"/>
-<path d="M73 10l25-17 38 4 14 17z" fill="#d9d1c6"/>
-<circle cx="54" cy="49" r="13" fill="#111"/><circle cx="54" cy="49" r="6" fill="#a8aaa7"/>
-<circle cx="165" cy="49" r="13" fill="#111"/><circle cx="165" cy="49" r="6" fill="#a8aaa7"/>
-<path d="M0 60h190" stroke="#4d1717" stroke-width="3"/>
-</g>
-<text x="250" y="57" fill="#174d38" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">Vorza</text>
-<text x="250" y="88" fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="16">Assistente inteligente de pilotagem</text>
-<text x="250" y="111" fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="16">e análise de telemetria para F1 25.</text>
-<line x1="250" y1="128" x2="530" y2="128" stroke="#8b8178"/>
-<text x="250" y="151" fill="#4d1717" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1">PYTHON  ·  UDP  ·  TELEMETRY</text>
-<text x="530" y="28" fill="#174d38" font-family="Arial" font-size="22" text-anchor="end">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190">
+  <defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2F2F2"/><stop offset="1" stop-color="#d8d2c9"/></linearGradient></defs>
+  <rect x="1" y="1" width="558" height="188" rx="16" fill="url(#paper)" stroke="#174D38" stroke-width="2"/>
+  <path d="M1 17 Q1 1 17 1 H145 L1 145Z" fill="#174D38"/>
+  <path d="M0 145 L145 0 H181 L0 181Z" fill="#4D1717" opacity=".9"/>
+  <!-- Stylized open-wheel F1 car -->
+  <g transform="translate(14 62)">
+    <g fill="#17191b" stroke="#0b0d0e" stroke-width="2">
+      <rect x="29" y="53" width="31" height="44" rx="9"/><rect x="156" y="53" width="31" height="44" rx="9"/>
+      <path d="M13 77h24l18-17 29-8 25-24 22 0 20 20 31 9 19 20-7 8H19Z"/>
+      <path d="M87 52l17-21h24l18 21-15 8h-31Z" fill="#293332"/>
+      <path d="M93 29l7-17h30l8 17Z" fill="#174D38"/>
+      <path d="M8 70h39l-5 8H6Z"/><path d="M168 69h35l8 8h-43Z"/>
+      <path d="M2 84h45v5H2ZM165 84h49v5h-49Z"/>
+    </g>
+    <g fill="#d9d9d9"><circle cx="44" cy="88" r="10"/><circle cx="172" cy="88" r="10"/></g>
+    <g fill="#174D38"><circle cx="44" cy="88" r="5"/><circle cx="172" cy="88" r="5"/></g>
+    <path d="M22 105h184" stroke="#4D1717" stroke-width="3"/>
+    <g fill="none" stroke="#174D38" stroke-width="2" opacity=".85">
+      <path d="M22 18h24l8-8h18"/><path d="M26 28h34l8-8h16"/><path d="M31 38h22"/>
+    </g>
+    <g fill="#174D38"><rect x="22" y="5" width="4" height="4"/><rect x="31" y="15" width="4" height="4"/><rect x="42" y="25" width="4" height="4"/></g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="250" y="57" fill="#174D38" font-size="30" font-weight="700">Vorza</text>
+    <text x="250" y="91" fill="#17191b" font-size="17">Assistente inteligente de pilotagem</text>
+    <text x="250" y="115" fill="#17191b" font-size="17">e análise de telemetria para F1 25.</text>
+    <line x1="250" y1="135" x2="527" y2="135" stroke="#8d8178"/>
+    <text x="250" y="160" fill="#4D1717" font-size="13" font-weight="700" letter-spacing="1">PYTHON · UDP · TELEMETRY</text>
+    <g transform="translate(510 17)" fill="none" stroke="#174D38" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 15V0h15M1 14L15 0"/></g>
+  </g>
 </svg>
